@@ -1,0 +1,13 @@
+[package]
+name = "crc-digest-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Logan Wallace"]
+description = "CRC-32 and Adler-32 checksums for files"
+license = "MIT"
+
+[dependencies]
+
+[[bin]]
+name = "crc"
+path = "src/main.rs"
