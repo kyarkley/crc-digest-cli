@@ -59,6 +59,11 @@ mod tests {
     }
 
     #[test]
+    fn crc32_notices_a_single_byte_edit() {
+        assert_ne!(crc32(b"archive.log"), crc32(b"archive.loG"));
+    }
+
+    #[test]
     fn adler32_matches_check_vector() {
         assert_eq!(adler32(b"Wikipedia"), 0x11e6_0398);
     }
